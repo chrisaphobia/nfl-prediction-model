@@ -1,38 +1,39 @@
 # 2026 live picks scorecard
 
-Updated Sunday, November 29, 2026 at 7:48 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
+Updated Monday, November 30, 2026 at 7:50 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
 
 ## Season to date
 
 | Method | Record | Accuracy | Brier |
 |---|---:|---:|---:|
-| Model | 2-4 | 33.3% | 0.2927 |
-| Betting favorite | 3-3 | 50.0% | 0.3657 |
-| Elo | 2-4 | 33.3% | 0.2890 |
+| Model | 10-6 | 62.5% | 0.2044 |
+| Betting favorite | 11-5 | 68.8% | 0.2233 |
+| Elo | 10-6 | 62.5% | 0.2070 |
 
 ## By week
 
 | Week | Games | Model | Favorite | Elo |
 |---|---:|---:|---:|---:|
 | 11 | 1 | 0 | 0 | 0 |
-| 12 | 5 | 2 | 3 | 2 |
+| 12 | 15 | 10 | 11 | 10 |
 
 ## Upcoming picks
 
 | Week | Date | Game | Model pick | Model win prob. | Elo pick |
 |---|---|---|---|---:|---|
-| 12 | 2026-11-29 | TEN @ JAX | **JAX** | 89% | JAX |
-| 12 | 2026-11-29 | NYJ @ MIA | **MIA** | 54% | MIA |
-| 12 | 2026-11-29 | NYG @ IND | **NYG** | 60% | NYG |
-| 12 | 2026-11-29 | BAL @ HOU | **HOU** | 71% | HOU |
-| 12 | 2026-11-29 | ATL @ MIN | **MIN** | 69% | MIN |
-| 12 | 2026-11-29 | NO @ CIN | **CIN** | 80% | CIN |
-| 12 | 2026-11-29 | NE @ LAC | **NE** | 71% | NE |
-| 12 | 2026-11-29 | SEA @ SF | **SF** | 58% | SF |
-| 12 | 2026-11-29 | WAS @ ARI | **WAS** | 62% | WAS |
-| 12 | 2026-11-29 | LV @ CLE | **CLE** | 65% | CLE |
 | 12 | 2026-11-30 | CAR @ TB | **TB** | 58% | TB |
 | 13 | 2026-12-03 | KC @ LA | **LA** | 65% | LA |
+| 13 | 2026-12-06 | WAS @ TEN | **WAS** | 73% | WAS |
+| 13 | 2026-12-06 | SF @ NYG | **SF** | 66% | SF |
+| 13 | 2026-12-06 | JAX @ CHI | **CHI** | 60% | CHI |
+| 13 | 2026-12-06 | GB @ NO | **GB** | 67% | GB |
+| 13 | 2026-12-06 | DET @ ATL | **DET** | 76% | DET |
+| 13 | 2026-12-06 | CIN @ CLE | **CIN** | 66% | CIN |
+| 13 | 2026-12-06 | PHI @ ARI | **PHI** | 63% | PHI |
+| 13 | 2026-12-06 | MIA @ DEN | **DEN** | 85% | DEN |
+| 13 | 2026-12-06 | BUF @ NE | **BUF** | 69% | BUF |
+| 13 | 2026-12-06 | HOU @ PIT | **PIT** | 58% | PIT |
+| 13 | 2026-12-07 | DAL @ SEA | **SEA** | 74% | SEA |
 
 ## Week 12 results
 
@@ -43,3 +44,13 @@ Updated Sunday, November 29, 2026 at 7:48 AM ET. Picks are made before kickoff a
 | KC @ BUF | 10–13 | BUF ✅ | BUF ✅ | BUF ✅ |
 | PHI @ DAL | 39–38 | DAL ❌ | DAL ❌ | DAL ❌ |
 | DEN @ PIT | 5–27 | DEN ❌ | DEN ❌ | DEN ❌ |
+| TEN @ JAX | 20–37 | JAX ✅ | JAX ✅ | JAX ✅ |
+| SEA @ SF | 17–20 | SF ✅ | SEA ❌ | SF ✅ |
+| NYJ @ MIA | 23–12 | MIA ❌ | NYJ ✅ | MIA ❌ |
+| NYG @ IND | 34–30 | NYG ✅ | NYG ✅ | NYG ✅ |
+| NE @ LAC | 35–10 | NE ✅ | NE ✅ | NE ✅ |
+| LV @ CLE | 16–13 | CLE ❌ | CLE ❌ | CLE ❌ |
+| BAL @ HOU | 23–26 | HOU ✅ | HOU ✅ | HOU ✅ |
+| ATL @ MIN | 14–28 | MIN ✅ | MIN ✅ | MIN ✅ |
+| WAS @ ARI | 27–17 | WAS ✅ | WAS ✅ | WAS ✅ |
+| NO @ CIN | 9–19 | CIN ✅ | CIN ✅ | CIN ✅ |
