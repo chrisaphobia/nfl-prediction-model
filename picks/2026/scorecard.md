@@ -1,6 +1,6 @@
 # 2026 live picks scorecard
 
-Updated Friday, December 4, 2026 at 7:48 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
+Updated Saturday, December 5, 2026 at 7:47 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
 
 ## Season to date
 
