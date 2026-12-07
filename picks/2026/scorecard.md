@@ -1,14 +1,14 @@
 # 2026 live picks scorecard
 
-Updated Sunday, December 6, 2026 at 7:47 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
+Updated Monday, December 7, 2026 at 7:48 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
 
 ## Season to date
 
 | Method | Record | Accuracy | Brier |
 |---|---:|---:|---:|
-| Model | 10-8 | 55.6% | 0.2238 |
-| Betting favorite | 11-7 | 61.1% | 0.2355 |
-| Elo | 10-8 | 55.6% | 0.2268 |
+| Model | 18-12 | 60.0% | 0.2245 |
+| Betting favorite | 18-12 | 60.0% | 0.2365 |
+| Elo | 18-12 | 60.0% | 0.2193 |
 
 ## By week
 
@@ -16,28 +16,42 @@ Updated Sunday, December 6, 2026 at 7:47 AM ET. Picks are made before kickoff an
 |---|---:|---:|---:|---:|
 | 11 | 1 | 0 | 0 | 0 |
 | 12 | 16 | 10 | 11 | 10 |
-| 13 | 1 | 0 | 0 | 0 |
+| 13 | 13 | 8 | 7 | 8 |
 
 ## Upcoming picks
 
 | Week | Date | Game | Model pick | Model win prob. | Elo pick |
 |---|---|---|---|---:|---|
-| 13 | 2026-12-06 | WAS @ TEN | **WAS** | 73% | WAS |
-| 13 | 2026-12-06 | SF @ NYG | **SF** | 66% | SF |
-| 13 | 2026-12-06 | JAX @ CHI | **CHI** | 60% | CHI |
-| 13 | 2026-12-06 | GB @ NO | **GB** | 67% | GB |
-| 13 | 2026-12-06 | DET @ ATL | **DET** | 76% | DET |
-| 13 | 2026-12-06 | CIN @ CLE | **CIN** | 66% | CIN |
-| 13 | 2026-12-06 | LAC @ TB | **TB** | 64% | TB |
-| 13 | 2026-12-06 | PHI @ ARI | **PHI** | 63% | PHI |
-| 13 | 2026-12-06 | MIA @ DEN | **DEN** | 85% | DEN |
-| 13 | 2026-12-06 | BUF @ NE | **BUF** | 69% | BUF |
-| 13 | 2026-12-06 | CAR @ MIN | **MIN** | 70% | MIN |
-| 13 | 2026-12-06 | HOU @ PIT | **PIT** | 58% | PIT |
 | 13 | 2026-12-07 | DAL @ SEA | **SEA** | 74% | SEA |
+| 14 | 2026-12-10 | MIN @ NE | **NE** | 52% | NE |
+| 14 | 2026-12-13 | TEN @ DET | **DET** | 87% | DET |
+| 14 | 2026-12-13 | TB @ BAL | **BAL** | 54% | BAL |
+| 14 | 2026-12-13 | NO @ CAR | **CAR** | 69% | CAR |
+| 14 | 2026-12-13 | KC @ CIN | **KC** | 56% | KC |
+| 14 | 2026-12-13 | HOU @ WAS | **HOU** | 55% | HOU |
+| 14 | 2026-12-13 | DEN @ NYJ | **DEN** | 72% | DEN |
+| 14 | 2026-12-13 | CHI @ MIA | **CHI** | 86% | CHI |
+| 14 | 2026-12-13 | ATL @ CLE | **CLE** | 68% | CLE |
+| 14 | 2026-12-13 | IND @ PHI | **PHI** | 56% | PHI |
+| 14 | 2026-12-13 | LAC @ LV | **LV** | 65% | LV |
+| 14 | 2026-12-13 | LA @ SF | **SF** | 66% | SF |
+| 14 | 2026-12-13 | BUF @ GB | **BUF** | 65% | BUF |
+| 14 | 2026-12-14 | PIT @ JAX | **JAX** | 57% | JAX |
 
 ## Week 13 results
 
 | Game | Final | Model | Favorite | Elo |
 |---|---|---|---|---|
 | KC @ LA | 17–10 | LA ❌ | LA ❌ | LA ❌ |
+| WAS @ TEN | 20–27 | WAS ❌ | WAS ❌ | WAS ❌ |
+| SF @ NYG | 33–23 | SF ✅ | SF ✅ | SF ✅ |
+| PHI @ ARI | 38–39 | PHI ❌ | PHI ❌ | PHI ❌ |
+| JAX @ CHI | 9–27 | CHI ✅ | CHI ✅ | CHI ✅ |
+| MIA @ DEN | 10–41 | DEN ✅ | DEN ✅ | DEN ✅ |
+| GB @ NO | 33–20 | GB ✅ | GB ✅ | GB ✅ |
+| DET @ ATL | 20–12 | DET ✅ | DET ✅ | DET ✅ |
+| CIN @ CLE | 10–27 | CIN ❌ | CIN ❌ | CIN ❌ |
+| BUF @ NE | 24–26 | BUF ❌ | BUF ❌ | BUF ❌ |
+| HOU @ PIT | 10–13 | PIT ✅ | HOU ❌ | PIT ✅ |
+| LAC @ TB | 12–20 | TB ✅ | TB ✅ | TB ✅ |
+| CAR @ MIN | 17–30 | MIN ✅ | MIN ✅ | MIN ✅ |
