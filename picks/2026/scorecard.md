@@ -1,14 +1,14 @@
 # 2026 live picks scorecard
 
-Updated Monday, December 7, 2026 at 7:48 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
+Updated Tuesday, December 8, 2026 at 7:47 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
 
 ## Season to date
 
 | Method | Record | Accuracy | Brier |
 |---|---:|---:|---:|
-| Model | 18-12 | 60.0% | 0.2245 |
-| Betting favorite | 18-12 | 60.0% | 0.2365 |
-| Elo | 18-12 | 60.0% | 0.2193 |
+| Model | 19-12 | 61.3% | 0.2195 |
+| Betting favorite | 19-12 | 61.3% | 0.2321 |
+| Elo | 19-12 | 61.3% | 0.2137 |
 
 ## By week
 
@@ -16,13 +16,12 @@ Updated Monday, December 7, 2026 at 7:48 AM ET. Picks are made before kickoff an
 |---|---:|---:|---:|---:|
 | 11 | 1 | 0 | 0 | 0 |
 | 12 | 16 | 10 | 11 | 10 |
-| 13 | 13 | 8 | 7 | 8 |
+| 13 | 14 | 9 | 8 | 9 |
 
 ## Upcoming picks
 
 | Week | Date | Game | Model pick | Model win prob. | Elo pick |
 |---|---|---|---|---:|---|
-| 13 | 2026-12-07 | DAL @ SEA | **SEA** | 74% | SEA |
 | 14 | 2026-12-10 | MIN @ NE | **NE** | 52% | NE |
 | 14 | 2026-12-13 | TEN @ DET | **DET** | 87% | DET |
 | 14 | 2026-12-13 | TB @ BAL | **BAL** | 54% | BAL |
@@ -35,6 +34,7 @@ Updated Monday, December 7, 2026 at 7:48 AM ET. Picks are made before kickoff an
 | 14 | 2026-12-13 | IND @ PHI | **PHI** | 56% | PHI |
 | 14 | 2026-12-13 | LAC @ LV | **LV** | 65% | LV |
 | 14 | 2026-12-13 | LA @ SF | **SF** | 66% | SF |
+| 14 | 2026-12-13 | NYG @ SEA | **SEA** | 75% | SEA |
 | 14 | 2026-12-13 | BUF @ GB | **BUF** | 65% | BUF |
 | 14 | 2026-12-14 | PIT @ JAX | **JAX** | 57% | JAX |
 
@@ -53,5 +53,6 @@ Updated Monday, December 7, 2026 at 7:48 AM ET. Picks are made before kickoff an
 | CIN @ CLE | 10–27 | CIN ❌ | CIN ❌ | CIN ❌ |
 | BUF @ NE | 24–26 | BUF ❌ | BUF ❌ | BUF ❌ |
 | HOU @ PIT | 10–13 | PIT ✅ | HOU ❌ | PIT ✅ |
+| DAL @ SEA | 10–36 | SEA ✅ | SEA ✅ | SEA ✅ |
 | LAC @ TB | 12–20 | TB ✅ | TB ✅ | TB ✅ |
 | CAR @ MIN | 17–30 | MIN ✅ | MIN ✅ | MIN ✅ |
