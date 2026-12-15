@@ -1,14 +1,14 @@
 # 2026 live picks scorecard
 
-Updated Monday, December 14, 2026 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
+Updated Tuesday, December 15, 2026 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
 
 ## Season to date
 
 | Method | Record | Accuracy | Brier |
 |---|---:|---:|---:|
-| Model | 27-18 | 60.0% | 0.2072 |
-| Betting favorite | 28-17 | 62.2% | 0.2154 |
-| Elo | 27-18 | 60.0% | 0.2030 |
+| Model | 28-18 | 60.9% | 0.2068 |
+| Betting favorite | 29-17 | 63.0% | 0.2128 |
+| Elo | 28-18 | 60.9% | 0.2020 |
 
 ## By week
 
@@ -17,13 +17,12 @@ Updated Monday, December 14, 2026 at 7:49 AM ET. Picks are made before kickoff a
 | 11 | 1 | 0 | 0 | 0 |
 | 12 | 16 | 10 | 11 | 10 |
 | 13 | 14 | 9 | 8 | 9 |
-| 14 | 14 | 8 | 9 | 8 |
+| 14 | 15 | 9 | 10 | 9 |
 
 ## Upcoming picks
 
 | Week | Date | Game | Model pick | Model win prob. | Elo pick |
 |---|---|---|---|---:|---|
-| 14 | 2026-12-14 | PIT @ JAX | **JAX** | 57% | JAX |
 | 15 | 2026-12-17 | SF @ LAC | **SF** | 80% | SF |
 | 15 | 2026-12-19 | SEA @ PHI | **SEA** | 79% | SEA |
 | 15 | 2026-12-19 | CHI @ BUF | **BUF** | 59% | BUF |
@@ -33,6 +32,8 @@ Updated Monday, December 14, 2026 at 7:49 AM ET. Picks are made before kickoff a
 | 15 | 2026-12-20 | CLE @ NYG | **CLE** | 51% | NYG |
 | 15 | 2026-12-20 | CIN @ CAR | **CIN** | 55% | CIN |
 | 15 | 2026-12-20 | ATL @ WAS | **WAS** | 67% | WAS |
+| 15 | 2026-12-20 | BAL @ PIT | **PIT** | 71% | PIT |
+| 15 | 2026-12-20 | JAX @ HOU | **JAX** | 58% | JAX |
 | 15 | 2026-12-20 | NYJ @ ARI | **ARI** | 51% | ARI |
 | 15 | 2026-12-20 | DAL @ LA | **LA** | 67% | LA |
 | 15 | 2026-12-20 | DEN @ LV | **DEN** | 77% | DEN |
@@ -56,4 +57,5 @@ Updated Monday, December 14, 2026 at 7:49 AM ET. Picks are made before kickoff a
 | BUF @ GB | 40–37 | BUF ✅ | BUF ✅ | BUF ✅ |
 | ATL @ CLE | 13–27 | CLE ✅ | CLE ✅ | CLE ✅ |
 | IND @ PHI | 27–0 | PHI ❌ | PHI ❌ | PHI ❌ |
+| PIT @ JAX | 9–27 | JAX ✅ | JAX ✅ | JAX ✅ |
 | NYG @ SEA | 10–38 | SEA ✅ | SEA ✅ | SEA ✅ |
