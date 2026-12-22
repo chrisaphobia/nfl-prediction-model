@@ -1,14 +1,14 @@
 # 2026 live picks scorecard
 
-Updated Monday, December 21, 2026 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
+Updated Tuesday, December 22, 2026 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
 
 ## Season to date
 
 | Method | Record | Accuracy | Brier |
 |---|---:|---:|---:|
-| Model | 35-25 | 58.3% | 0.2094 |
-| Betting favorite | 38-22 | 63.3% | 0.2165 |
-| Elo | 36-24 | 60.0% | 0.2046 |
+| Model | 35-26 | 57.4% | 0.2107 |
+| Betting favorite | 38-23 | 62.3% | 0.2243 |
+| Elo | 36-25 | 59.0% | 0.2073 |
 
 ## By week
 
@@ -18,13 +18,12 @@ Updated Monday, December 21, 2026 at 7:49 AM ET. Picks are made before kickoff a
 | 12 | 16 | 10 | 11 | 10 |
 | 13 | 14 | 9 | 8 | 9 |
 | 14 | 15 | 9 | 10 | 9 |
-| 15 | 14 | 7 | 9 | 8 |
+| 15 | 15 | 7 | 9 | 8 |
 
 ## Upcoming picks
 
 | Week | Date | Game | Model pick | Model win prob. | Elo pick |
 |---|---|---|---|---:|---|
-| 15 | 2026-12-21 | NE @ KC | **KC** | 54% | KC |
 | 16 | 2026-12-24 | HOU @ PHI | **HOU** | 63% | HOU |
 | 16 | 2026-12-25 | GB @ CHI | **CHI** | 71% | CHI |
 | 16 | 2026-12-25 | BUF @ DEN | **BUF** | 52% | BUF |
@@ -36,7 +35,9 @@ Updated Monday, December 21, 2026 at 7:49 AM ET. Picks are made before kickoff a
 | 16 | 2026-12-27 | CLE @ BAL | **CLE** | 51% | BAL |
 | 16 | 2026-12-27 | CAR @ PIT | **PIT** | 57% | PIT |
 | 16 | 2026-12-27 | ARI @ NO | **NO** | 64% | NO |
+| 16 | 2026-12-27 | NE @ NYJ | **NE** | 63% | NE |
 | 16 | 2026-12-27 | TEN @ LV | **LV** | 57% | LV |
+| 16 | 2026-12-27 | SF @ KC | **SF** | 67% | SF |
 | 16 | 2026-12-27 | JAX @ DAL | **JAX** | 73% | JAX |
 | 16 | 2026-12-28 | NYG @ DET | **DET** | 74% | DET |
 
@@ -57,4 +58,5 @@ Updated Monday, December 21, 2026 at 7:49 AM ET. Picks are made before kickoff a
 | CIN @ CAR | 20–45 | CIN ❌ | CIN ❌ | CIN ❌ |
 | ATL @ WAS | 22–21 | WAS ❌ | WAS ❌ | WAS ❌ |
 | DEN @ LV | 31–30 | DEN ✅ | DEN ✅ | DEN ✅ |
+| NE @ KC | 23–20 | KC ❌ | KC ❌ | KC ❌ |
 | JAX @ HOU | 16–10 | JAX ✅ | HOU ❌ | JAX ✅ |
