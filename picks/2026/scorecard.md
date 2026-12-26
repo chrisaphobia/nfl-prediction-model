@@ -1,14 +1,14 @@
 # 2026 live picks scorecard
 
-Updated Friday, December 25, 2026 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
+Updated Saturday, December 26, 2026 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
 
 ## Season to date
 
 | Method | Record | Accuracy | Brier |
 |---|---:|---:|---:|
-| Model | 36-26 | 58.1% | 0.2096 |
-| Betting favorite | 39-23 | 62.9% | 0.2220 |
-| Elo | 37-25 | 59.7% | 0.2061 |
+| Model | 39-26 | 60.0% | 0.2060 |
+| Betting favorite | 42-23 | 64.6% | 0.2183 |
+| Elo | 40-25 | 61.5% | 0.2025 |
 
 ## By week
 
@@ -19,15 +19,12 @@ Updated Friday, December 25, 2026 at 7:49 AM ET. Picks are made before kickoff a
 | 13 | 14 | 9 | 8 | 9 |
 | 14 | 15 | 9 | 10 | 9 |
 | 15 | 15 | 7 | 9 | 8 |
-| 16 | 1 | 1 | 1 | 1 |
+| 16 | 4 | 4 | 4 | 4 |
 
 ## Upcoming picks
 
 | Week | Date | Game | Model pick | Model win prob. | Elo pick |
 |---|---|---|---|---:|---|
-| 16 | 2026-12-25 | GB @ CHI | **CHI** | 71% | CHI |
-| 16 | 2026-12-25 | BUF @ DEN | **BUF** | 52% | BUF |
-| 16 | 2026-12-25 | LA @ SEA | **SEA** | 71% | SEA |
 | 16 | 2026-12-26 | CIN @ IND | **CIN** | 62% | CIN |
 | 16 | 2026-12-26 | WAS @ MIN | **MIN** | 74% | MIN |
 | 16 | 2026-12-27 | TB @ ATL | **TB** | 51% | ATL |
@@ -40,9 +37,13 @@ Updated Friday, December 25, 2026 at 7:49 AM ET. Picks are made before kickoff a
 | 16 | 2026-12-27 | SF @ KC | **SF** | 67% | SF |
 | 16 | 2026-12-27 | JAX @ DAL | **JAX** | 73% | JAX |
 | 16 | 2026-12-28 | NYG @ DET | **DET** | 74% | DET |
+| 17 | 2027-01-04 | HOU @ GB | **GB** | 57% | GB |
 
 ## Week 16 results
 
 | Game | Final | Model | Favorite | Elo |
 |---|---|---|---|---|
 | HOU @ PHI | 17–13 | HOU ✅ | HOU ✅ | HOU ✅ |
+| BUF @ DEN | 24–20 | BUF ✅ | BUF ✅ | BUF ✅ |
+| GB @ CHI | 19–21 | CHI ✅ | CHI ✅ | CHI ✅ |
+| LA @ SEA | 13–20 | SEA ✅ | SEA ✅ | SEA ✅ |
