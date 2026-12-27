@@ -1,14 +1,14 @@
 # 2026 live picks scorecard
 
-Updated Saturday, December 26, 2026 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
+Updated Sunday, December 27, 2026 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
 
 ## Season to date
 
 | Method | Record | Accuracy | Brier |
 |---|---:|---:|---:|
-| Model | 39-26 | 60.0% | 0.2060 |
-| Betting favorite | 42-23 | 64.6% | 0.2183 |
-| Elo | 40-25 | 61.5% | 0.2025 |
+| Model | 40-27 | 59.7% | 0.2101 |
+| Betting favorite | 43-24 | 64.2% | 0.2202 |
+| Elo | 41-26 | 61.2% | 0.2068 |
 
 ## By week
 
@@ -19,14 +19,12 @@ Updated Saturday, December 26, 2026 at 7:49 AM ET. Picks are made before kickoff
 | 13 | 14 | 9 | 8 | 9 |
 | 14 | 15 | 9 | 10 | 9 |
 | 15 | 15 | 7 | 9 | 8 |
-| 16 | 4 | 4 | 4 | 4 |
+| 16 | 6 | 5 | 5 | 5 |
 
 ## Upcoming picks
 
 | Week | Date | Game | Model pick | Model win prob. | Elo pick |
 |---|---|---|---|---:|---|
-| 16 | 2026-12-26 | CIN @ IND | **CIN** | 62% | CIN |
-| 16 | 2026-12-26 | WAS @ MIN | **MIN** | 74% | MIN |
 | 16 | 2026-12-27 | TB @ ATL | **TB** | 51% | ATL |
 | 16 | 2026-12-27 | LAC @ MIA | **LAC** | 62% | LAC |
 | 16 | 2026-12-27 | CLE @ BAL | **CLE** | 51% | BAL |
@@ -47,3 +45,5 @@ Updated Saturday, December 26, 2026 at 7:49 AM ET. Picks are made before kickoff
 | BUF @ DEN | 24–20 | BUF ✅ | BUF ✅ | BUF ✅ |
 | GB @ CHI | 19–21 | CHI ✅ | CHI ✅ | CHI ✅ |
 | LA @ SEA | 13–20 | SEA ✅ | SEA ✅ | SEA ✅ |
+| CIN @ IND | 41–23 | CIN ✅ | CIN ✅ | CIN ✅ |
+| WAS @ MIN | 17–10 | MIN ❌ | MIN ❌ | MIN ❌ |
