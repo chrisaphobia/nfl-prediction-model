@@ -1,14 +1,14 @@
 # 2026 live picks scorecard
 
-Updated Thursday, December 31, 2026 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
+Updated Friday, January 1, 2027 at 7:49 AM ET. Picks are made before kickoff and never edited (see the git history of `picks.csv`). The model is logistic regression without the betting line; the favorite uses the closing moneyline. Ties are not graded.
 
 ## Season to date
 
 | Method | Record | Accuracy | Brier |
 |---|---:|---:|---:|
-| Model | 46-31 | 59.7% | 0.2122 |
-| Betting favorite | 52-25 | 67.5% | 0.2118 |
-| Elo | 47-30 | 61.0% | 0.2105 |
+| Model | 47-31 | 60.3% | 0.2105 |
+| Betting favorite | 53-25 | 67.9% | 0.2095 |
+| Elo | 48-30 | 61.5% | 0.2088 |
 
 ## By week
 
@@ -20,12 +20,12 @@ Updated Thursday, December 31, 2026 at 7:49 AM ET. Picks are made before kickoff
 | 14 | 15 | 9 | 10 | 9 |
 | 15 | 15 | 7 | 9 | 8 |
 | 16 | 16 | 11 | 14 | 11 |
+| 17 | 1 | 1 | 1 | 1 |
 
 ## Upcoming picks
 
 | Week | Date | Game | Model pick | Model win prob. | Elo pick |
 |---|---|---|---|---:|---|
-| 17 | 2026-12-31 | BAL @ CIN | **CIN** | 72% | CIN |
 | 17 | 2027-01-02 | WAS @ JAX | **JAX** | 76% | JAX |
 | 17 | 2027-01-02 | KC @ LAC | **KC** | 69% | KC |
 | 17 | 2027-01-03 | BUF @ MIA | **BUF** | 90% | BUF |
@@ -42,23 +42,8 @@ Updated Thursday, December 31, 2026 at 7:49 AM ET. Picks are made before kickoff
 | 17 | 2027-01-03 | DEN @ NE | **DEN** | 60% | DEN |
 | 17 | 2027-01-04 | HOU @ GB | **GB** | 57% | GB |
 
-## Week 16 results
+## Week 17 results
 
 | Game | Final | Model | Favorite | Elo |
 |---|---|---|---|---|
-| HOU @ PHI | 17–13 | HOU ✅ | HOU ✅ | HOU ✅ |
-| BUF @ DEN | 24–20 | BUF ✅ | BUF ✅ | BUF ✅ |
-| GB @ CHI | 19–21 | CHI ✅ | CHI ✅ | CHI ✅ |
-| LA @ SEA | 13–20 | SEA ✅ | SEA ✅ | SEA ✅ |
-| CIN @ IND | 41–23 | CIN ✅ | CIN ✅ | CIN ✅ |
-| WAS @ MIN | 17–10 | MIN ❌ | MIN ❌ | MIN ❌ |
-| TEN @ LV | 10–16 | LV ✅ | LV ✅ | LV ✅ |
-| TB @ ATL | 26–9 | TB ✅ | TB ✅ | ATL ❌ |
-| LAC @ MIA | 22–20 | LAC ✅ | LAC ✅ | LAC ✅ |
-| CLE @ BAL | 20–23 | CLE ❌ | BAL ✅ | BAL ✅ |
-| CAR @ PIT | 16–6 | PIT ❌ | CAR ✅ | PIT ❌ |
-| ARI @ NO | 16–41 | NO ✅ | NO ✅ | NO ✅ |
-| JAX @ DAL | 30–24 | JAX ✅ | JAX ✅ | JAX ✅ |
-| NYG @ DET | 10–17 | DET ✅ | DET ✅ | DET ✅ |
-| SF @ KC | 9–20 | SF ❌ | SF ❌ | SF ❌ |
-| NE @ NYJ | 0–34 | NE ❌ | NYJ ✅ | NE ❌ |
+| BAL @ CIN | 30–37 | CIN ✅ | CIN ✅ | CIN ✅ |
